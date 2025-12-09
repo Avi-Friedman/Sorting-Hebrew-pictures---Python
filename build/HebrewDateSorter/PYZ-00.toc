@@ -1,0 +1,1538 @@
+('C:\\Users\\Avi Friedman\\ממיין תמונות '
+ 'עברי\\build\\HebrewDateSorter\\PYZ-00.pyz',
+ [('_compat_pickle',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\_compat_pickle.py',
+   'PYMODULE'),
+  ('_compression',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\_compression.py',
+   'PYMODULE'),
+  ('_py_abc',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\_py_abc.py',
+   'PYMODULE'),
+  ('_pydecimal',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\_pydecimal.py',
+   'PYMODULE'),
+  ('_strptime',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\_strptime.py',
+   'PYMODULE'),
+  ('_threading_local',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\_threading_local.py',
+   'PYMODULE'),
+  ('argparse',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\argparse.py',
+   'PYMODULE'),
+  ('ast',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\ast.py',
+   'PYMODULE'),
+  ('base64',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\base64.py',
+   'PYMODULE'),
+  ('bisect',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\bisect.py',
+   'PYMODULE'),
+  ('bz2',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\bz2.py',
+   'PYMODULE'),
+  ('calendar',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\calendar.py',
+   'PYMODULE'),
+  ('contextlib',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\contextlib.py',
+   'PYMODULE'),
+  ('contextvars',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\contextvars.py',
+   'PYMODULE'),
+  ('convertdate',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\convertdate\\__init__.py',
+   'PYMODULE'),
+  ('convertdate.armenian',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\convertdate\\armenian.py',
+   'PYMODULE'),
+  ('convertdate.bahai',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\convertdate\\bahai.py',
+   'PYMODULE'),
+  ('convertdate.coptic',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\convertdate\\coptic.py',
+   'PYMODULE'),
+  ('convertdate.data',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\convertdate\\data\\__init__.py',
+   'PYMODULE'),
+  ('convertdate.data.french_republican_days',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\convertdate\\data\\french_republican_days.py',
+   'PYMODULE'),
+  ('convertdate.data.positivist',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\convertdate\\data\\positivist.py',
+   'PYMODULE'),
+  ('convertdate.daycount',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\convertdate\\daycount.py',
+   'PYMODULE'),
+  ('convertdate.dublin',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\convertdate\\dublin.py',
+   'PYMODULE'),
+  ('convertdate.french_republican',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\convertdate\\french_republican.py',
+   'PYMODULE'),
+  ('convertdate.gregorian',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\convertdate\\gregorian.py',
+   'PYMODULE'),
+  ('convertdate.hebrew',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\convertdate\\hebrew.py',
+   'PYMODULE'),
+  ('convertdate.holidays',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\convertdate\\holidays.py',
+   'PYMODULE'),
+  ('convertdate.indian_civil',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\convertdate\\indian_civil.py',
+   'PYMODULE'),
+  ('convertdate.islamic',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\convertdate\\islamic.py',
+   'PYMODULE'),
+  ('convertdate.iso',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\convertdate\\iso.py',
+   'PYMODULE'),
+  ('convertdate.julian',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\convertdate\\julian.py',
+   'PYMODULE'),
+  ('convertdate.julianday',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\convertdate\\julianday.py',
+   'PYMODULE'),
+  ('convertdate.mayan',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\convertdate\\mayan.py',
+   'PYMODULE'),
+  ('convertdate.ordinal',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\convertdate\\ordinal.py',
+   'PYMODULE'),
+  ('convertdate.persian',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\convertdate\\persian.py',
+   'PYMODULE'),
+  ('convertdate.positivist',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\convertdate\\positivist.py',
+   'PYMODULE'),
+  ('convertdate.utils',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\convertdate\\utils.py',
+   'PYMODULE'),
+  ('copy',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\copy.py',
+   'PYMODULE'),
+  ('csv',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\csv.py',
+   'PYMODULE'),
+  ('dataclasses',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\dataclasses.py',
+   'PYMODULE'),
+  ('datetime',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\datetime.py',
+   'PYMODULE'),
+  ('decimal',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\decimal.py',
+   'PYMODULE'),
+  ('dis',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\dis.py',
+   'PYMODULE'),
+  ('email',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\email\\__init__.py',
+   'PYMODULE'),
+  ('email._encoded_words',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\email\\_encoded_words.py',
+   'PYMODULE'),
+  ('email._header_value_parser',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\email\\_header_value_parser.py',
+   'PYMODULE'),
+  ('email._parseaddr',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\email\\_parseaddr.py',
+   'PYMODULE'),
+  ('email._policybase',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\email\\_policybase.py',
+   'PYMODULE'),
+  ('email.base64mime',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\email\\base64mime.py',
+   'PYMODULE'),
+  ('email.charset',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\email\\charset.py',
+   'PYMODULE'),
+  ('email.contentmanager',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\email\\contentmanager.py',
+   'PYMODULE'),
+  ('email.encoders',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\email\\encoders.py',
+   'PYMODULE'),
+  ('email.errors',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\email\\errors.py',
+   'PYMODULE'),
+  ('email.feedparser',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\email\\feedparser.py',
+   'PYMODULE'),
+  ('email.generator',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\email\\generator.py',
+   'PYMODULE'),
+  ('email.header',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\email\\header.py',
+   'PYMODULE'),
+  ('email.headerregistry',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\email\\headerregistry.py',
+   'PYMODULE'),
+  ('email.iterators',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\email\\iterators.py',
+   'PYMODULE'),
+  ('email.message',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\email\\message.py',
+   'PYMODULE'),
+  ('email.parser',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\email\\parser.py',
+   'PYMODULE'),
+  ('email.policy',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\email\\policy.py',
+   'PYMODULE'),
+  ('email.quoprimime',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\email\\quoprimime.py',
+   'PYMODULE'),
+  ('email.utils',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\email\\utils.py',
+   'PYMODULE'),
+  ('exifread',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\exifread\\__init__.py',
+   'PYMODULE'),
+  ('exifread.core',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\exifread\\core\\__init__.py',
+   'PYMODULE'),
+  ('exifread.core.exceptions',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\exifread\\core\\exceptions.py',
+   'PYMODULE'),
+  ('exifread.core.exif_header',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\exifread\\core\\exif_header.py',
+   'PYMODULE'),
+  ('exifread.core.find_exif',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\exifread\\core\\find_exif.py',
+   'PYMODULE'),
+  ('exifread.core.heic',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\exifread\\core\\heic.py',
+   'PYMODULE'),
+  ('exifread.core.ifd_tag',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\exifread\\core\\ifd_tag.py',
+   'PYMODULE'),
+  ('exifread.core.jpeg',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\exifread\\core\\jpeg.py',
+   'PYMODULE'),
+  ('exifread.core.jxl',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\exifread\\core\\jxl.py',
+   'PYMODULE'),
+  ('exifread.core.utils',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\exifread\\core\\utils.py',
+   'PYMODULE'),
+  ('exifread.core.xmp',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\exifread\\core\\xmp.py',
+   'PYMODULE'),
+  ('exifread.exif_log',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\exifread\\exif_log.py',
+   'PYMODULE'),
+  ('exifread.serialize',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\exifread\\serialize.py',
+   'PYMODULE'),
+  ('exifread.tags',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\exifread\\tags\\__init__.py',
+   'PYMODULE'),
+  ('exifread.tags.exif',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\exifread\\tags\\exif.py',
+   'PYMODULE'),
+  ('exifread.tags.fields',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\exifread\\tags\\fields.py',
+   'PYMODULE'),
+  ('exifread.tags.makernote',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\exifread\\tags\\makernote\\__init__.py',
+   'PYMODULE'),
+  ('exifread.tags.makernote.apple',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\exifread\\tags\\makernote\\apple.py',
+   'PYMODULE'),
+  ('exifread.tags.makernote.canon',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\exifread\\tags\\makernote\\canon.py',
+   'PYMODULE'),
+  ('exifread.tags.makernote.casio',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\exifread\\tags\\makernote\\casio.py',
+   'PYMODULE'),
+  ('exifread.tags.makernote.dji',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\exifread\\tags\\makernote\\dji.py',
+   'PYMODULE'),
+  ('exifread.tags.makernote.fujifilm',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\exifread\\tags\\makernote\\fujifilm.py',
+   'PYMODULE'),
+  ('exifread.tags.makernote.nikon',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\exifread\\tags\\makernote\\nikon.py',
+   'PYMODULE'),
+  ('exifread.tags.makernote.olympus',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\exifread\\tags\\makernote\\olympus.py',
+   'PYMODULE'),
+  ('exifread.tags.makernote.sony',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\exifread\\tags\\makernote\\sony.py',
+   'PYMODULE'),
+  ('exifread.tags.str_utils',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\exifread\\tags\\str_utils.py',
+   'PYMODULE'),
+  ('exifread.utils',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\exifread\\utils.py',
+   'PYMODULE'),
+  ('fnmatch',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\fnmatch.py',
+   'PYMODULE'),
+  ('fractions',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\fractions.py',
+   'PYMODULE'),
+  ('ftplib',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\ftplib.py',
+   'PYMODULE'),
+  ('getopt',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\getopt.py',
+   'PYMODULE'),
+  ('getpass',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\getpass.py',
+   'PYMODULE'),
+  ('gettext',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\gettext.py',
+   'PYMODULE'),
+  ('gzip',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\gzip.py',
+   'PYMODULE'),
+  ('hachoir',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\hachoir\\__init__.py',
+   'PYMODULE'),
+  ('hachoir.core',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\hachoir\\core\\__init__.py',
+   'PYMODULE'),
+  ('hachoir.core.bits',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\hachoir\\core\\bits.py',
+   'PYMODULE'),
+  ('hachoir.core.config',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\hachoir\\core\\config.py',
+   'PYMODULE'),
+  ('hachoir.core.dict',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\hachoir\\core\\dict.py',
+   'PYMODULE'),
+  ('hachoir.core.endian',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\hachoir\\core\\endian.py',
+   'PYMODULE'),
+  ('hachoir.core.error',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\hachoir\\core\\error.py',
+   'PYMODULE'),
+  ('hachoir.core.event_handler',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\hachoir\\core\\event_handler.py',
+   'PYMODULE'),
+  ('hachoir.core.i18n',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\hachoir\\core\\i18n.py',
+   'PYMODULE'),
+  ('hachoir.core.iso639',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\hachoir\\core\\iso639.py',
+   'PYMODULE'),
+  ('hachoir.core.language',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\hachoir\\core\\language.py',
+   'PYMODULE'),
+  ('hachoir.core.log',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\hachoir\\core\\log.py',
+   'PYMODULE'),
+  ('hachoir.core.text_handler',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\hachoir\\core\\text_handler.py',
+   'PYMODULE'),
+  ('hachoir.core.tools',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\hachoir\\core\\tools.py',
+   'PYMODULE'),
+  ('hachoir.field',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\hachoir\\field\\__init__.py',
+   'PYMODULE'),
+  ('hachoir.field.basic_field_set',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\hachoir\\field\\basic_field_set.py',
+   'PYMODULE'),
+  ('hachoir.field.bit_field',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\hachoir\\field\\bit_field.py',
+   'PYMODULE'),
+  ('hachoir.field.byte_field',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\hachoir\\field\\byte_field.py',
+   'PYMODULE'),
+  ('hachoir.field.character',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\hachoir\\field\\character.py',
+   'PYMODULE'),
+  ('hachoir.field.enum',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\hachoir\\field\\enum.py',
+   'PYMODULE'),
+  ('hachoir.field.fake_array',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\hachoir\\field\\fake_array.py',
+   'PYMODULE'),
+  ('hachoir.field.field',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\hachoir\\field\\field.py',
+   'PYMODULE'),
+  ('hachoir.field.field_set',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\hachoir\\field\\field_set.py',
+   'PYMODULE'),
+  ('hachoir.field.float',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\hachoir\\field\\float.py',
+   'PYMODULE'),
+  ('hachoir.field.fragment',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\hachoir\\field\\fragment.py',
+   'PYMODULE'),
+  ('hachoir.field.generic_field_set',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\hachoir\\field\\generic_field_set.py',
+   'PYMODULE'),
+  ('hachoir.field.helper',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\hachoir\\field\\helper.py',
+   'PYMODULE'),
+  ('hachoir.field.integer',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\hachoir\\field\\integer.py',
+   'PYMODULE'),
+  ('hachoir.field.link',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\hachoir\\field\\link.py',
+   'PYMODULE'),
+  ('hachoir.field.padding',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\hachoir\\field\\padding.py',
+   'PYMODULE'),
+  ('hachoir.field.parser',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\hachoir\\field\\parser.py',
+   'PYMODULE'),
+  ('hachoir.field.seekable_field_set',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\hachoir\\field\\seekable_field_set.py',
+   'PYMODULE'),
+  ('hachoir.field.static_field_set',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\hachoir\\field\\static_field_set.py',
+   'PYMODULE'),
+  ('hachoir.field.string_field',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\hachoir\\field\\string_field.py',
+   'PYMODULE'),
+  ('hachoir.field.sub_file',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\hachoir\\field\\sub_file.py',
+   'PYMODULE'),
+  ('hachoir.field.timestamp',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\hachoir\\field\\timestamp.py',
+   'PYMODULE'),
+  ('hachoir.field.vector',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\hachoir\\field\\vector.py',
+   'PYMODULE'),
+  ('hachoir.metadata',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\hachoir\\metadata\\__init__.py',
+   'PYMODULE'),
+  ('hachoir.metadata.archive',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\hachoir\\metadata\\archive.py',
+   'PYMODULE'),
+  ('hachoir.metadata.audio',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\hachoir\\metadata\\audio.py',
+   'PYMODULE'),
+  ('hachoir.metadata.config',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\hachoir\\metadata\\config.py',
+   'PYMODULE'),
+  ('hachoir.metadata.cr2',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\hachoir\\metadata\\cr2.py',
+   'PYMODULE'),
+  ('hachoir.metadata.file_system',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\hachoir\\metadata\\file_system.py',
+   'PYMODULE'),
+  ('hachoir.metadata.filter',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\hachoir\\metadata\\filter.py',
+   'PYMODULE'),
+  ('hachoir.metadata.formatter',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\hachoir\\metadata\\formatter.py',
+   'PYMODULE'),
+  ('hachoir.metadata.image',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\hachoir\\metadata\\image.py',
+   'PYMODULE'),
+  ('hachoir.metadata.jpeg',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\hachoir\\metadata\\jpeg.py',
+   'PYMODULE'),
+  ('hachoir.metadata.metadata',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\hachoir\\metadata\\metadata.py',
+   'PYMODULE'),
+  ('hachoir.metadata.metadata_item',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\hachoir\\metadata\\metadata_item.py',
+   'PYMODULE'),
+  ('hachoir.metadata.misc',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\hachoir\\metadata\\misc.py',
+   'PYMODULE'),
+  ('hachoir.metadata.program',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\hachoir\\metadata\\program.py',
+   'PYMODULE'),
+  ('hachoir.metadata.register',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\hachoir\\metadata\\register.py',
+   'PYMODULE'),
+  ('hachoir.metadata.riff',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\hachoir\\metadata\\riff.py',
+   'PYMODULE'),
+  ('hachoir.metadata.safe',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\hachoir\\metadata\\safe.py',
+   'PYMODULE'),
+  ('hachoir.metadata.setter',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\hachoir\\metadata\\setter.py',
+   'PYMODULE'),
+  ('hachoir.metadata.timezone',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\hachoir\\metadata\\timezone.py',
+   'PYMODULE'),
+  ('hachoir.metadata.video',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\hachoir\\metadata\\video.py',
+   'PYMODULE'),
+  ('hachoir.parser',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\hachoir\\parser\\__init__.py',
+   'PYMODULE'),
+  ('hachoir.parser.archive',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\hachoir\\parser\\archive\\__init__.py',
+   'PYMODULE'),
+  ('hachoir.parser.archive.ace',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\hachoir\\parser\\archive\\ace.py',
+   'PYMODULE'),
+  ('hachoir.parser.archive.ar',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\hachoir\\parser\\archive\\ar.py',
+   'PYMODULE'),
+  ('hachoir.parser.archive.arj',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\hachoir\\parser\\archive\\arj.py',
+   'PYMODULE'),
+  ('hachoir.parser.archive.bomstore',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\hachoir\\parser\\archive\\bomstore.py',
+   'PYMODULE'),
+  ('hachoir.parser.archive.bzip2_parser',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\hachoir\\parser\\archive\\bzip2_parser.py',
+   'PYMODULE'),
+  ('hachoir.parser.archive.cab',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\hachoir\\parser\\archive\\cab.py',
+   'PYMODULE'),
+  ('hachoir.parser.archive.gzip_parser',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\hachoir\\parser\\archive\\gzip_parser.py',
+   'PYMODULE'),
+  ('hachoir.parser.archive.lzx',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\hachoir\\parser\\archive\\lzx.py',
+   'PYMODULE'),
+  ('hachoir.parser.archive.mar',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\hachoir\\parser\\archive\\mar.py',
+   'PYMODULE'),
+  ('hachoir.parser.archive.mozilla_ar',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\hachoir\\parser\\archive\\mozilla_ar.py',
+   'PYMODULE'),
+  ('hachoir.parser.archive.prs_pak',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\hachoir\\parser\\archive\\prs_pak.py',
+   'PYMODULE'),
+  ('hachoir.parser.archive.rar',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\hachoir\\parser\\archive\\rar.py',
+   'PYMODULE'),
+  ('hachoir.parser.archive.rpm',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\hachoir\\parser\\archive\\rpm.py',
+   'PYMODULE'),
+  ('hachoir.parser.archive.sevenzip',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\hachoir\\parser\\archive\\sevenzip.py',
+   'PYMODULE'),
+  ('hachoir.parser.archive.tar',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\hachoir\\parser\\archive\\tar.py',
+   'PYMODULE'),
+  ('hachoir.parser.archive.zip',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\hachoir\\parser\\archive\\zip.py',
+   'PYMODULE'),
+  ('hachoir.parser.archive.zlib',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\hachoir\\parser\\archive\\zlib.py',
+   'PYMODULE'),
+  ('hachoir.parser.audio',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\hachoir\\parser\\audio\\__init__.py',
+   'PYMODULE'),
+  ('hachoir.parser.audio.aiff',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\hachoir\\parser\\audio\\aiff.py',
+   'PYMODULE'),
+  ('hachoir.parser.audio.au',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\hachoir\\parser\\audio\\au.py',
+   'PYMODULE'),
+  ('hachoir.parser.audio.flac',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\hachoir\\parser\\audio\\flac.py',
+   'PYMODULE'),
+  ('hachoir.parser.audio.id3',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\hachoir\\parser\\audio\\id3.py',
+   'PYMODULE'),
+  ('hachoir.parser.audio.itunesdb',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\hachoir\\parser\\audio\\itunesdb.py',
+   'PYMODULE'),
+  ('hachoir.parser.audio.midi',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\hachoir\\parser\\audio\\midi.py',
+   'PYMODULE'),
+  ('hachoir.parser.audio.mod',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\hachoir\\parser\\audio\\mod.py',
+   'PYMODULE'),
+  ('hachoir.parser.audio.modplug',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\hachoir\\parser\\audio\\modplug.py',
+   'PYMODULE'),
+  ('hachoir.parser.audio.mpeg_audio',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\hachoir\\parser\\audio\\mpeg_audio.py',
+   'PYMODULE'),
+  ('hachoir.parser.audio.real_audio',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\hachoir\\parser\\audio\\real_audio.py',
+   'PYMODULE'),
+  ('hachoir.parser.audio.s3m',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\hachoir\\parser\\audio\\s3m.py',
+   'PYMODULE'),
+  ('hachoir.parser.audio.xm',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\hachoir\\parser\\audio\\xm.py',
+   'PYMODULE'),
+  ('hachoir.parser.common',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\hachoir\\parser\\common\\__init__.py',
+   'PYMODULE'),
+  ('hachoir.parser.common.deflate',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\hachoir\\parser\\common\\deflate.py',
+   'PYMODULE'),
+  ('hachoir.parser.common.msdos',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\hachoir\\parser\\common\\msdos.py',
+   'PYMODULE'),
+  ('hachoir.parser.common.tracker',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\hachoir\\parser\\common\\tracker.py',
+   'PYMODULE'),
+  ('hachoir.parser.common.win32',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\hachoir\\parser\\common\\win32.py',
+   'PYMODULE'),
+  ('hachoir.parser.common.win32_lang_id',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\hachoir\\parser\\common\\win32_lang_id.py',
+   'PYMODULE'),
+  ('hachoir.parser.container',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\hachoir\\parser\\container\\__init__.py',
+   'PYMODULE'),
+  ('hachoir.parser.container.action_script',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\hachoir\\parser\\container\\action_script.py',
+   'PYMODULE'),
+  ('hachoir.parser.container.asn1',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\hachoir\\parser\\container\\asn1.py',
+   'PYMODULE'),
+  ('hachoir.parser.container.mkv',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\hachoir\\parser\\container\\mkv.py',
+   'PYMODULE'),
+  ('hachoir.parser.container.mp4',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\hachoir\\parser\\container\\mp4.py',
+   'PYMODULE'),
+  ('hachoir.parser.container.ogg',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\hachoir\\parser\\container\\ogg.py',
+   'PYMODULE'),
+  ('hachoir.parser.container.realmedia',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\hachoir\\parser\\container\\realmedia.py',
+   'PYMODULE'),
+  ('hachoir.parser.container.riff',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\hachoir\\parser\\container\\riff.py',
+   'PYMODULE'),
+  ('hachoir.parser.container.swf',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\hachoir\\parser\\container\\swf.py',
+   'PYMODULE'),
+  ('hachoir.parser.file_system',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\hachoir\\parser\\file_system\\__init__.py',
+   'PYMODULE'),
+  ('hachoir.parser.file_system.ext2',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\hachoir\\parser\\file_system\\ext2.py',
+   'PYMODULE'),
+  ('hachoir.parser.file_system.fat',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\hachoir\\parser\\file_system\\fat.py',
+   'PYMODULE'),
+  ('hachoir.parser.file_system.iso9660',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\hachoir\\parser\\file_system\\iso9660.py',
+   'PYMODULE'),
+  ('hachoir.parser.file_system.linux_swap',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\hachoir\\parser\\file_system\\linux_swap.py',
+   'PYMODULE'),
+  ('hachoir.parser.file_system.mbr',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\hachoir\\parser\\file_system\\mbr.py',
+   'PYMODULE'),
+  ('hachoir.parser.file_system.ntfs',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\hachoir\\parser\\file_system\\ntfs.py',
+   'PYMODULE'),
+  ('hachoir.parser.file_system.reiser_fs',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\hachoir\\parser\\file_system\\reiser_fs.py',
+   'PYMODULE'),
+  ('hachoir.parser.game',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\hachoir\\parser\\game\\__init__.py',
+   'PYMODULE'),
+  ('hachoir.parser.game.blp',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\hachoir\\parser\\game\\blp.py',
+   'PYMODULE'),
+  ('hachoir.parser.game.laf',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\hachoir\\parser\\game\\laf.py',
+   'PYMODULE'),
+  ('hachoir.parser.game.spider_man_video',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\hachoir\\parser\\game\\spider_man_video.py',
+   'PYMODULE'),
+  ('hachoir.parser.game.zsnes',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\hachoir\\parser\\game\\zsnes.py',
+   'PYMODULE'),
+  ('hachoir.parser.guess',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\hachoir\\parser\\guess.py',
+   'PYMODULE'),
+  ('hachoir.parser.image',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\hachoir\\parser\\image\\__init__.py',
+   'PYMODULE'),
+  ('hachoir.parser.image.bmp',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\hachoir\\parser\\image\\bmp.py',
+   'PYMODULE'),
+  ('hachoir.parser.image.common',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\hachoir\\parser\\image\\common.py',
+   'PYMODULE'),
+  ('hachoir.parser.image.cr2',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\hachoir\\parser\\image\\cr2.py',
+   'PYMODULE'),
+  ('hachoir.parser.image.exif',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\hachoir\\parser\\image\\exif.py',
+   'PYMODULE'),
+  ('hachoir.parser.image.gif',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\hachoir\\parser\\image\\gif.py',
+   'PYMODULE'),
+  ('hachoir.parser.image.ico',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\hachoir\\parser\\image\\ico.py',
+   'PYMODULE'),
+  ('hachoir.parser.image.iptc',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\hachoir\\parser\\image\\iptc.py',
+   'PYMODULE'),
+  ('hachoir.parser.image.jpeg',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\hachoir\\parser\\image\\jpeg.py',
+   'PYMODULE'),
+  ('hachoir.parser.image.pcx',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\hachoir\\parser\\image\\pcx.py',
+   'PYMODULE'),
+  ('hachoir.parser.image.photoshop_metadata',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\hachoir\\parser\\image\\photoshop_metadata.py',
+   'PYMODULE'),
+  ('hachoir.parser.image.png',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\hachoir\\parser\\image\\png.py',
+   'PYMODULE'),
+  ('hachoir.parser.image.psd',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\hachoir\\parser\\image\\psd.py',
+   'PYMODULE'),
+  ('hachoir.parser.image.tga',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\hachoir\\parser\\image\\tga.py',
+   'PYMODULE'),
+  ('hachoir.parser.image.tiff',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\hachoir\\parser\\image\\tiff.py',
+   'PYMODULE'),
+  ('hachoir.parser.image.wmf',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\hachoir\\parser\\image\\wmf.py',
+   'PYMODULE'),
+  ('hachoir.parser.image.xcf',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\hachoir\\parser\\image\\xcf.py',
+   'PYMODULE'),
+  ('hachoir.parser.misc',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\hachoir\\parser\\misc\\__init__.py',
+   'PYMODULE'),
+  ('hachoir.parser.misc.bplist',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\hachoir\\parser\\misc\\bplist.py',
+   'PYMODULE'),
+  ('hachoir.parser.misc.chm',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\hachoir\\parser\\misc\\chm.py',
+   'PYMODULE'),
+  ('hachoir.parser.misc.common',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\hachoir\\parser\\misc\\common.py',
+   'PYMODULE'),
+  ('hachoir.parser.misc.dsstore',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\hachoir\\parser\\misc\\dsstore.py',
+   'PYMODULE'),
+  ('hachoir.parser.misc.file_3do',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\hachoir\\parser\\misc\\file_3do.py',
+   'PYMODULE'),
+  ('hachoir.parser.misc.file_3ds',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\hachoir\\parser\\misc\\file_3ds.py',
+   'PYMODULE'),
+  ('hachoir.parser.misc.fit',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\hachoir\\parser\\misc\\fit.py',
+   'PYMODULE'),
+  ('hachoir.parser.misc.gnome_keyring',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\hachoir\\parser\\misc\\gnome_keyring.py',
+   'PYMODULE'),
+  ('hachoir.parser.misc.hlp',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\hachoir\\parser\\misc\\hlp.py',
+   'PYMODULE'),
+  ('hachoir.parser.misc.lnk',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\hachoir\\parser\\misc\\lnk.py',
+   'PYMODULE'),
+  ('hachoir.parser.misc.mapsforge_map',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\hachoir\\parser\\misc\\mapsforge_map.py',
+   'PYMODULE'),
+  ('hachoir.parser.misc.msoffice',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\hachoir\\parser\\misc\\msoffice.py',
+   'PYMODULE'),
+  ('hachoir.parser.misc.msoffice_summary',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\hachoir\\parser\\misc\\msoffice_summary.py',
+   'PYMODULE'),
+  ('hachoir.parser.misc.mstask',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\hachoir\\parser\\misc\\mstask.py',
+   'PYMODULE'),
+  ('hachoir.parser.misc.ole2',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\hachoir\\parser\\misc\\ole2.py',
+   'PYMODULE'),
+  ('hachoir.parser.misc.ole2_util',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\hachoir\\parser\\misc\\ole2_util.py',
+   'PYMODULE'),
+  ('hachoir.parser.misc.pcf',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\hachoir\\parser\\misc\\pcf.py',
+   'PYMODULE'),
+  ('hachoir.parser.misc.pdf',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\hachoir\\parser\\misc\\pdf.py',
+   'PYMODULE'),
+  ('hachoir.parser.misc.pifv',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\hachoir\\parser\\misc\\pifv.py',
+   'PYMODULE'),
+  ('hachoir.parser.misc.torrent',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\hachoir\\parser\\misc\\torrent.py',
+   'PYMODULE'),
+  ('hachoir.parser.misc.ttf',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\hachoir\\parser\\misc\\ttf.py',
+   'PYMODULE'),
+  ('hachoir.parser.misc.word_2',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\hachoir\\parser\\misc\\word_2.py',
+   'PYMODULE'),
+  ('hachoir.parser.misc.word_doc',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\hachoir\\parser\\misc\\word_doc.py',
+   'PYMODULE'),
+  ('hachoir.parser.network',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\hachoir\\parser\\network\\__init__.py',
+   'PYMODULE'),
+  ('hachoir.parser.network.common',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\hachoir\\parser\\network\\common.py',
+   'PYMODULE'),
+  ('hachoir.parser.network.ouid',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\hachoir\\parser\\network\\ouid.py',
+   'PYMODULE'),
+  ('hachoir.parser.network.tcpdump',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\hachoir\\parser\\network\\tcpdump.py',
+   'PYMODULE'),
+  ('hachoir.parser.parser',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\hachoir\\parser\\parser.py',
+   'PYMODULE'),
+  ('hachoir.parser.parser_list',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\hachoir\\parser\\parser_list.py',
+   'PYMODULE'),
+  ('hachoir.parser.program',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\hachoir\\parser\\program\\__init__.py',
+   'PYMODULE'),
+  ('hachoir.parser.program.elf',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\hachoir\\parser\\program\\elf.py',
+   'PYMODULE'),
+  ('hachoir.parser.program.exe',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\hachoir\\parser\\program\\exe.py',
+   'PYMODULE'),
+  ('hachoir.parser.program.exe_ne',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\hachoir\\parser\\program\\exe_ne.py',
+   'PYMODULE'),
+  ('hachoir.parser.program.exe_pe',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\hachoir\\parser\\program\\exe_pe.py',
+   'PYMODULE'),
+  ('hachoir.parser.program.exe_res',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\hachoir\\parser\\program\\exe_res.py',
+   'PYMODULE'),
+  ('hachoir.parser.program.java',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\hachoir\\parser\\program\\java.py',
+   'PYMODULE'),
+  ('hachoir.parser.program.java_serialized',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\hachoir\\parser\\program\\java_serialized.py',
+   'PYMODULE'),
+  ('hachoir.parser.program.macho',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\hachoir\\parser\\program\\macho.py',
+   'PYMODULE'),
+  ('hachoir.parser.program.nds',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\hachoir\\parser\\program\\nds.py',
+   'PYMODULE'),
+  ('hachoir.parser.program.prc',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\hachoir\\parser\\program\\prc.py',
+   'PYMODULE'),
+  ('hachoir.parser.program.python',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\hachoir\\parser\\program\\python.py',
+   'PYMODULE'),
+  ('hachoir.parser.video',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\hachoir\\parser\\video\\__init__.py',
+   'PYMODULE'),
+  ('hachoir.parser.video.amf',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\hachoir\\parser\\video\\amf.py',
+   'PYMODULE'),
+  ('hachoir.parser.video.asf',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\hachoir\\parser\\video\\asf.py',
+   'PYMODULE'),
+  ('hachoir.parser.video.flv',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\hachoir\\parser\\video\\flv.py',
+   'PYMODULE'),
+  ('hachoir.parser.video.fourcc',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\hachoir\\parser\\video\\fourcc.py',
+   'PYMODULE'),
+  ('hachoir.parser.video.mpeg_ts',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\hachoir\\parser\\video\\mpeg_ts.py',
+   'PYMODULE'),
+  ('hachoir.parser.video.mpeg_video',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\hachoir\\parser\\video\\mpeg_video.py',
+   'PYMODULE'),
+  ('hachoir.stream',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\hachoir\\stream\\__init__.py',
+   'PYMODULE'),
+  ('hachoir.stream.input',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\hachoir\\stream\\input.py',
+   'PYMODULE'),
+  ('hachoir.stream.input_helper',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\hachoir\\stream\\input_helper.py',
+   'PYMODULE'),
+  ('hachoir.stream.output',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\hachoir\\stream\\output.py',
+   'PYMODULE'),
+  ('hachoir.stream.stream',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\hachoir\\stream\\stream.py',
+   'PYMODULE'),
+  ('hashlib',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\hashlib.py',
+   'PYMODULE'),
+  ('http',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\http\\__init__.py',
+   'PYMODULE'),
+  ('http.client',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\http\\client.py',
+   'PYMODULE'),
+  ('http.cookiejar',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\http\\cookiejar.py',
+   'PYMODULE'),
+  ('importlib',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\importlib\\__init__.py',
+   'PYMODULE'),
+  ('importlib._abc',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\importlib\\_abc.py',
+   'PYMODULE'),
+  ('importlib._bootstrap',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\importlib\\_bootstrap.py',
+   'PYMODULE'),
+  ('importlib._bootstrap_external',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\importlib\\_bootstrap_external.py',
+   'PYMODULE'),
+  ('importlib.abc',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\importlib\\abc.py',
+   'PYMODULE'),
+  ('importlib.machinery',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\importlib\\machinery.py',
+   'PYMODULE'),
+  ('importlib.metadata',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\importlib\\metadata\\__init__.py',
+   'PYMODULE'),
+  ('importlib.metadata._adapters',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\importlib\\metadata\\_adapters.py',
+   'PYMODULE'),
+  ('importlib.metadata._collections',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\importlib\\metadata\\_collections.py',
+   'PYMODULE'),
+  ('importlib.metadata._functools',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\importlib\\metadata\\_functools.py',
+   'PYMODULE'),
+  ('importlib.metadata._itertools',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\importlib\\metadata\\_itertools.py',
+   'PYMODULE'),
+  ('importlib.metadata._meta',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\importlib\\metadata\\_meta.py',
+   'PYMODULE'),
+  ('importlib.metadata._text',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\importlib\\metadata\\_text.py',
+   'PYMODULE'),
+  ('importlib.readers',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\importlib\\readers.py',
+   'PYMODULE'),
+  ('importlib.resources',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\importlib\\resources\\__init__.py',
+   'PYMODULE'),
+  ('importlib.resources._adapters',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\importlib\\resources\\_adapters.py',
+   'PYMODULE'),
+  ('importlib.resources._common',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\importlib\\resources\\_common.py',
+   'PYMODULE'),
+  ('importlib.resources._itertools',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\importlib\\resources\\_itertools.py',
+   'PYMODULE'),
+  ('importlib.resources._legacy',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\importlib\\resources\\_legacy.py',
+   'PYMODULE'),
+  ('importlib.resources.abc',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\importlib\\resources\\abc.py',
+   'PYMODULE'),
+  ('importlib.resources.readers',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\importlib\\resources\\readers.py',
+   'PYMODULE'),
+  ('importlib.util',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\importlib\\util.py',
+   'PYMODULE'),
+  ('inspect',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\inspect.py',
+   'PYMODULE'),
+  ('ipaddress',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\ipaddress.py',
+   'PYMODULE'),
+  ('logging',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\logging\\__init__.py',
+   'PYMODULE'),
+  ('lzma',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\lzma.py',
+   'PYMODULE'),
+  ('mimetypes',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\mimetypes.py',
+   'PYMODULE'),
+  ('netrc',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\netrc.py',
+   'PYMODULE'),
+  ('nturl2path',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\nturl2path.py',
+   'PYMODULE'),
+  ('numbers',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\numbers.py',
+   'PYMODULE'),
+  ('opcode',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\opcode.py',
+   'PYMODULE'),
+  ('pathlib',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\pathlib.py',
+   'PYMODULE'),
+  ('pickle',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\pickle.py',
+   'PYMODULE'),
+  ('pprint',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\pprint.py',
+   'PYMODULE'),
+  ('py_compile',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\py_compile.py',
+   'PYMODULE'),
+  ('pymeeus',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\pymeeus\\__init__.py',
+   'PYMODULE'),
+  ('pymeeus.Angle',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\pymeeus\\Angle.py',
+   'PYMODULE'),
+  ('pymeeus.Coordinates',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\pymeeus\\Coordinates.py',
+   'PYMODULE'),
+  ('pymeeus.Earth',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\pymeeus\\Earth.py',
+   'PYMODULE'),
+  ('pymeeus.Epoch',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\pymeeus\\Epoch.py',
+   'PYMODULE'),
+  ('pymeeus.Interpolation',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\pymeeus\\Interpolation.py',
+   'PYMODULE'),
+  ('pymeeus.Sun',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\pymeeus\\Sun.py',
+   'PYMODULE'),
+  ('pymeeus.base',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\pymeeus\\base.py',
+   'PYMODULE'),
+  ('quopri',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\quopri.py',
+   'PYMODULE'),
+  ('random',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\random.py',
+   'PYMODULE'),
+  ('selectors',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\selectors.py',
+   'PYMODULE'),
+  ('shlex',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\shlex.py',
+   'PYMODULE'),
+  ('shutil',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\shutil.py',
+   'PYMODULE'),
+  ('signal',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\signal.py',
+   'PYMODULE'),
+  ('socket',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\socket.py',
+   'PYMODULE'),
+  ('ssl',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\ssl.py',
+   'PYMODULE'),
+  ('statistics',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\statistics.py',
+   'PYMODULE'),
+  ('string',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\string.py',
+   'PYMODULE'),
+  ('stringprep',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\stringprep.py',
+   'PYMODULE'),
+  ('subprocess',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\subprocess.py',
+   'PYMODULE'),
+  ('tarfile',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\tarfile.py',
+   'PYMODULE'),
+  ('tempfile',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\tempfile.py',
+   'PYMODULE'),
+  ('textwrap',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\textwrap.py',
+   'PYMODULE'),
+  ('threading',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\threading.py',
+   'PYMODULE'),
+  ('tkinter',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\tkinter\\__init__.py',
+   'PYMODULE'),
+  ('tkinter.commondialog',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\tkinter\\commondialog.py',
+   'PYMODULE'),
+  ('tkinter.constants',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\tkinter\\constants.py',
+   'PYMODULE'),
+  ('tkinter.dialog',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\tkinter\\dialog.py',
+   'PYMODULE'),
+  ('tkinter.filedialog',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\tkinter\\filedialog.py',
+   'PYMODULE'),
+  ('tkinter.messagebox',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\tkinter\\messagebox.py',
+   'PYMODULE'),
+  ('tkinter.simpledialog',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\tkinter\\simpledialog.py',
+   'PYMODULE'),
+  ('tkinter.ttk',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\tkinter\\ttk.py',
+   'PYMODULE'),
+  ('token',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\token.py',
+   'PYMODULE'),
+  ('tokenize',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\tokenize.py',
+   'PYMODULE'),
+  ('tracemalloc',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\tracemalloc.py',
+   'PYMODULE'),
+  ('typing',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\typing.py',
+   'PYMODULE'),
+  ('urllib',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\urllib\\__init__.py',
+   'PYMODULE'),
+  ('urllib.error',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\urllib\\error.py',
+   'PYMODULE'),
+  ('urllib.parse',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\urllib\\parse.py',
+   'PYMODULE'),
+  ('urllib.request',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\urllib\\request.py',
+   'PYMODULE'),
+  ('urllib.response',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\urllib\\response.py',
+   'PYMODULE'),
+  ('xml',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\xml\\__init__.py',
+   'PYMODULE'),
+  ('xml.dom',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\xml\\dom\\__init__.py',
+   'PYMODULE'),
+  ('xml.dom.NodeFilter',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\xml\\dom\\NodeFilter.py',
+   'PYMODULE'),
+  ('xml.dom.domreg',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\xml\\dom\\domreg.py',
+   'PYMODULE'),
+  ('xml.dom.expatbuilder',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\xml\\dom\\expatbuilder.py',
+   'PYMODULE'),
+  ('xml.dom.minicompat',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\xml\\dom\\minicompat.py',
+   'PYMODULE'),
+  ('xml.dom.minidom',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\xml\\dom\\minidom.py',
+   'PYMODULE'),
+  ('xml.dom.pulldom',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\xml\\dom\\pulldom.py',
+   'PYMODULE'),
+  ('xml.dom.xmlbuilder',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\xml\\dom\\xmlbuilder.py',
+   'PYMODULE'),
+  ('xml.parsers',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\xml\\parsers\\__init__.py',
+   'PYMODULE'),
+  ('xml.parsers.expat',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\xml\\parsers\\expat.py',
+   'PYMODULE'),
+  ('xml.sax',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\xml\\sax\\__init__.py',
+   'PYMODULE'),
+  ('xml.sax._exceptions',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\xml\\sax\\_exceptions.py',
+   'PYMODULE'),
+  ('xml.sax.expatreader',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\xml\\sax\\expatreader.py',
+   'PYMODULE'),
+  ('xml.sax.handler',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\xml\\sax\\handler.py',
+   'PYMODULE'),
+  ('xml.sax.saxutils',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\xml\\sax\\saxutils.py',
+   'PYMODULE'),
+  ('xml.sax.xmlreader',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\xml\\sax\\xmlreader.py',
+   'PYMODULE'),
+  ('zipfile',
+   'C:\\Users\\Avi '
+   'Friedman\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\zipfile.py',
+   'PYMODULE')])
